@@ -52,6 +52,7 @@
 - Python
 - Java
 - Allure
+- Chrome Browser
 
 ## Порядок запуска тестов и генерация allure-отчета
 
